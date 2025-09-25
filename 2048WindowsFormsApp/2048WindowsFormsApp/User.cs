@@ -9,11 +9,14 @@ namespace _2048WindowsFormsApp
     public class User
     {
         public string Name;
+        public string Description;
         public int Score = 0;        
 
-        public User(string userName)
+        public User(string name, string description, int score)
         {
-            Name = userName;
+            Name = name;
+            Description = description;
+            Score = score;
         }
 
         public void AcceptUserScore(int bestScore)
